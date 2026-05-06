@@ -39,9 +39,9 @@ export default async function HomePage() {
 
   // Serialize Decimal to number to avoid serialization errors
   const services = servicesData.map(service => ({
-    ...service,
+   ...service,
     items: service.items.map(item => ({
-      ...item,
+     ...item,
       price: Number(item.price),
     })),
   }))
@@ -86,7 +86,7 @@ export default async function HomePage() {
   ]
 
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex-col">
       <Header user={user} />
 
       <main className="flex-1">
@@ -125,13 +125,18 @@ export default async function HomePage() {
 
               <p className="mt-6 text-lg sm:text-xl text-slate-300 leading-relaxed max-w-xl opacity-0 animate-fade-in-up delay-100">
                 Premium laundry and dry cleaning services with free pickup and delivery.
-                Schedule online and let us take care of the rest.
+                Schedule online and let Shipshape take care of the rest.
               </p>
 
-              <div className="mt-10 flex flex-col sm:flex-row gap-4 opacity-0 animate-fade-in-up delay-200">
-                <Link href={user ? "/services" : "/register"}>
+              {/* Moto */}
+              <p className="mt-4 text-base sm:text-lg text-green-300 italic font-medium tracking-wide opacity-0 animate-fade-in-up delay-150">
+                "Cleanness breeds emotional intelligence"
+              </p>
+
+              <div className="mt-10 flex-col sm:flex-row gap-4 opacity-0 animate-fade-in-up delay-200">
+                <Link href={user? "/services" : "/register"}>
                   <Button size="lg" className="w-full sm:w-auto btn-shine px-8 h-14 text-base shadow-lg shadow-green-600/25 hover:shadow-green-600/40 transition-all">
-                    {user ? "Schedule Pickup" : "Get Started Free"}
+                    {user? "Schedule Pickup" : "Book Pickup Now"}
                   </Button>
                 </Link>
                 <Link href="#pricing">
@@ -142,24 +147,24 @@ export default async function HomePage() {
               </div>
 
               {/* Trust indicators */}
-              <div className="mt-12 flex flex-wrap gap-x-8 gap-y-4 text-sm text-slate-400 opacity-0 animate-fade-in-up delay-300">
+              <div className="mt-12 flex-wrap gap-x-8 gap-y-4 text-sm text-slate-400 opacity-0 animate-fade-in-up delay-300">
                 <span className="flex items-center gap-2">
                   <svg className="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                   </svg>
-                  Free pickup & delivery
+                  Free pickup & delivery across Abuja
                 </span>
                 <span className="flex items-center gap-2">
                   <svg className="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                   </svg>
-                  48-hour turnaround
+                  48-hour turnaround or it’s on us
                 </span>
                 <span className="flex items-center gap-2">
                   <svg className="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                   </svg>
-                  Satisfaction guaranteed
+                  100% satisfaction guaranteed
                 </span>
               </div>
             </div>
@@ -216,7 +221,7 @@ export default async function HomePage() {
                     <div className="hidden md:block absolute top-10 left-[60%] w-[80%] h-[2px] bg-gradient-to-r from-green-200 to-transparent" />
                   )}
 
-                  <div className="relative bg-white rounded-2xl p-8 border border-slate-100 hover:border-green-200 hover:shadow-xl hover:shadow-green-500/5 transition-all duration-300 card-hover">
+                  <div className="relative bg-white rounded-2xl p-8 border-slate-100 hover:border-green-200 hover:shadow-xl hover:shadow-green-500/5 transition-all duration-300 card-hover">
                     <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-green-500 to-green-600 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-green-500/25">
                       <span className="text-xl font-bold text-white">{item.step}</span>
                     </div>
@@ -246,9 +251,9 @@ export default async function HomePage() {
               {services.map((service, index) => (
                 <div
                   key={service.id}
-                  className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl hover:shadow-slate-200/50 transition-all duration-300 card-hover"
+                  className="bg-white rounded-2xl border-slate-200 overflow-hidden shadow-sm hover:shadow-xl hover:shadow-slate-200/50 transition-all duration-300 card-hover"
                 >
-                  <div className={`px-6 py-6 ${index === 0 ? 'bg-gradient-to-r from-green-600 to-green-500' : 'bg-gradient-to-r from-slate-800 to-slate-700'}`}>
+                  <div className={`px-6 py-6 ${index === 0? 'bg-gradient-to-r from-green-600 to-green-500' : 'bg-gradient-to-r from-slate-800 to-slate-700'}`}>
                     <h3 className="text-xl font-semibold text-white">{service.name}</h3>
                     <p className="text-sm text-white/70 mt-1">{service.description}</p>
                   </div>
@@ -294,7 +299,7 @@ export default async function HomePage() {
               {features.map((feature) => (
                 <div
                   key={feature.title}
-                  className="group p-6 rounded-2xl bg-slate-50 hover:bg-green-50 border border-transparent hover:border-green-200 transition-all duration-300 card-hover"
+                  className="group p-6 rounded-2xl bg-slate-50 hover:bg-green-50 border-transparent hover:border-green-200 transition-all duration-300 card-hover"
                 >
                   <div className="w-12 h-12 rounded-xl bg-green-100 text-green-600 flex items-center justify-center mb-5 group-hover:bg-green-600 group-hover:text-white transition-all duration-300">
                     {feature.icon}
@@ -320,12 +325,12 @@ export default async function HomePage() {
               Ready to Simplify Your Laundry?
             </h2>
             <p className="text-xl text-slate-300 mb-10 max-w-2xl mx-auto">
-              Join thousands of satisfied customers who have made laundry day stress-free.
+              Join thousands of satisfied customers who have made laundry day stress-free with Shipshape.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <Link href={user ? "/services" : "/register"}>
+              <Link href={user? "/services" : "/register"}>
                 <Button size="lg" className="btn-shine px-10 h-14 text-base shadow-lg shadow-green-500/25">
-                  {user ? "Schedule Pickup" : "Get Started Free"}
+                  {user? "Schedule Pickup" : "Get Started Free"}
                 </Button>
               </Link>
               <Link href="/services">
