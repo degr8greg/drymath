@@ -10,7 +10,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Dry - Professional Laundry & Dry Cleaning Services",
+  title: "ShipShape - Professional Laundry & Dry Cleaning Services",
   description: "Professional laundry and dry cleaning services delivered to your doorstep. Schedule a pickup and let us handle the rest.",
 };
 

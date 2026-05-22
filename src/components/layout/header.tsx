@@ -56,15 +56,18 @@ export function Header({ user }: HeaderProps) {
                 ? 'bg-gradient-to-br from-green-500 to-green-600 shadow-md shadow-green-500/25'
                 : 'bg-white/20 backdrop-blur-sm'
             )}>
-              <svg className="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M7 4v16M17 4v16M3 8h4m10 0h4M3 12h18M3 16h4m10 0h4" />
-              </svg>
+		<img 
+     		src="/shipshape-icon.png" 
+      		alt="Shipshape" 
+      		className="w-6 h-6"
+    		/>
+      
             </div>
             <span className={cn(
               'text-xl font-bold tracking-tight transition-colors duration-300',
               showSolidHeader ? 'text-slate-900' : 'text-white'
             )}>
-              DryMath
+              ShipShape
             </span>
           </Link>
 
