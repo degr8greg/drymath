@@ -1,4 +1,4 @@
-import Link from 'next/link'
+  import Link from 'next/link'
 
 export default function AuthLayout({
   children,
@@ -29,7 +29,7 @@ export default function AuthLayout({
                 <path strokeLinecap="round" strokeLinejoin="round" d="M7 4v16M17 4v16M3 8h4m10 0h4M3 12h18M3 16h4m10 0h4" />
               </svg>
             </div>
-            <span className="text-2xl font-bold text-white">DryMath</span>
+            <span className="text-2xl font-bold text-white">ShipShape</span>
           </Link>
 
           {/* Main content */}
@@ -75,7 +75,7 @@ export default function AuthLayout({
               ))}
             </div>
             <p className="text-slate-300 text-sm leading-relaxed">
-              &ldquo;DryMath has made laundry day stress-free. The pickup and delivery is so convenient, and my clothes always come back perfectly clean.&rdquo;
+              &ldquo;ShipShape has made laundry day stress-free. The pickup and delivery is so convenient, and my clothes always come back perfectly clean.&rdquo;
             </p>
             <div className="flex items-center gap-3 mt-4">
               <div className="w-10 h-10 rounded-full bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center text-white font-semibold text-sm">
@@ -100,7 +100,7 @@ export default function AuthLayout({
                 <path strokeLinecap="round" strokeLinejoin="round" d="M7 4v16M17 4v16M3 8h4m10 0h4M3 12h18M3 16h4m10 0h4" />
               </svg>
             </div>
-            <span className="text-xl font-bold text-slate-900">DryMath</span>
+            <span className="text-xl font-bold text-slate-900">ShipShape</span>
           </Link>
         </div>
 
@@ -113,7 +113,7 @@ export default function AuthLayout({
 
         {/* Footer */}
         <div className="p-6 text-center text-sm text-slate-500">
-          <p>&copy; {new Date().getFullYear()} DryMath. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} ShipShape. All rights reserved.</p>
         </div>
       </div>
     </div>
