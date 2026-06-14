@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+ import { Metadata } from 'next'
 import { redirect } from 'next/navigation'
 import prisma from '@/lib/prisma'
 import { getCurrentUser } from '@/actions/auth'
@@ -6,7 +6,7 @@ import { getAddresses } from '@/actions/addresses'
 import { BookingContent } from './booking-content'
 
 export const metadata: Metadata = {
-  title: 'Schedule Pickup | DryMath',
+  title: 'Schedule Pickup | ShipShape',
   description: 'Schedule your laundry pickup and delivery.',
 }
 

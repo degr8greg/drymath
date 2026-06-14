@@ -1,11 +1,11 @@
-import { Metadata } from 'next'
+ import { Metadata } from 'next'
 import { redirect } from 'next/navigation'
 import { getCurrentUser } from '@/actions/auth'
 import { getAddresses } from '@/actions/addresses'
 import { AddressesList } from '@/components/addresses/addresses-list'
 
 export const metadata: Metadata = {
-  title: 'My Addresses | DryMath',
+  title: 'My Addresses | ShipShape',
   description: 'Manage your pickup and delivery addresses.',
 }
 

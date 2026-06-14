@@ -1,11 +1,11 @@
-import { Metadata } from 'next'
+ import { Metadata } from 'next'
 import Link from 'next/link'
 import prisma from '@/lib/prisma'
 import { formatCurrency, formatDate, getStatusLabel, getStatusColor } from '@/lib/utils'
 import { OrderStatus, PaymentStatus } from '@prisma/client'
 
 export const metadata: Metadata = {
-  title: 'Dashboard | Admin | DryMath',
+  title: 'Dashboard | Admin | ShipShape',
   description: 'Admin dashboard overview',
 }
 

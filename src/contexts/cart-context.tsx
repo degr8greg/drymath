@@ -1,4 +1,4 @@
-'use client'
+ 'use client'
 
 import { createContext, useContext, useState, useEffect, ReactNode } from 'react'
 import { ServiceItem } from '@prisma/client'
@@ -24,7 +24,7 @@ interface CartContextType {
 
 const CartContext = createContext<CartContextType | undefined>(undefined)
 
-const CART_STORAGE_KEY = 'drymath_cart'
+const CART_STORAGE_KEY = 'ShipShape_cart'
 
 export function CartProvider({ children }: { children: ReactNode }) {
   const [items, setItems] = useState<CartItem[]>([])

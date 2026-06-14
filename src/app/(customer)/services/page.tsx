@@ -1,9 +1,9 @@
-import { Metadata } from 'next'
+ import { Metadata } from 'next'
 import prisma from '@/lib/prisma'
 import { ServicesContent } from './services-content'
 
 export const metadata: Metadata = {
-  title: 'Services & Pricing | DryMath',
+  title: 'Services & Pricing | ShipShape',
   description: 'View our laundry and dry cleaning services and pricing.',
 }
 

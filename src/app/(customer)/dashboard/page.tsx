@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+ import { Metadata } from 'next'
 import { redirect } from 'next/navigation'
 import Link from 'next/link'
 import { getCurrentUser } from '@/actions/auth'
@@ -7,7 +7,7 @@ import prisma from '@/lib/prisma'
 import { formatCurrency, getStatusLabel, getStatusColor } from '@/lib/utils'
 
 export const metadata: Metadata = {
-  title: 'Dashboard | DryMath',
+  title: 'Dashboard | ShipShape',
   description: 'View your laundry orders and account overview.',
 }
 

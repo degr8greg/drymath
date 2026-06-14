@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+  import { Metadata } from 'next'
 import { redirect } from 'next/navigation'
 import Link from 'next/link'
 import { getCurrentUser } from '@/actions/auth'
@@ -7,7 +7,7 @@ import { Button } from '@/components/ui'
 import { formatCurrency, formatDate, getStatusLabel, getStatusColor } from '@/lib/utils'
 
 export const metadata: Metadata = {
-  title: 'My Orders | DryMath',
+  title: 'My Orders | ShipShape',
   description: 'View your laundry order history.',
 }
 

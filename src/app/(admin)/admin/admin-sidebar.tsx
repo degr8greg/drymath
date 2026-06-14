@@ -1,4 +1,4 @@
-'use client'
+ 'use client'
 
 import { useState } from 'react'
 import Link from 'next/link'
@@ -77,7 +77,7 @@ export function AdminSidebar({ user }: AdminSidebarProps) {
               <path strokeLinecap="round" strokeLinejoin="round" d="M7 4v16M17 4v16M3 8h4m10 0h4M3 12h18M3 16h4m10 0h4" />
             </svg>
           </div>
-          <span className="text-lg font-bold text-white">DryMath</span>
+          <span className="text-lg font-bold text-white">ShipShape</span>
         </Link>
         <button
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -165,7 +165,7 @@ export function AdminSidebar({ user }: AdminSidebarProps) {
                   </svg>
                 </div>
                 <div>
-                  <span className="text-lg font-bold text-white">DryMath</span>
+                  <span className="text-lg font-bold text-white">ShipShape</span>
                   <p className="text-xs text-slate-500">Admin Panel</p>
                 </div>
               </Link>

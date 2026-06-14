@@ -1,9 +1,9 @@
-import { Metadata } from 'next'
+ import { Metadata } from 'next'
 import prisma from '@/lib/prisma'
 import { UsersContent } from './users-content'
 
 export const metadata: Metadata = {
-  title: 'Users | Admin | DryMath',
+  title: 'Users | Admin | ShipShape',
   description: 'Manage staff and driver accounts',
 }
 

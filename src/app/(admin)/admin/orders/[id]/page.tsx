@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+ import { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { format } from 'date-fns'
@@ -13,7 +13,7 @@ interface AdminOrderDetailPageProps {
 export async function generateMetadata({ params }: AdminOrderDetailPageProps): Promise<Metadata> {
   const { id } = await params
   return {
-    title: `Order Details | Admin | DryMath`,
+    title: `Order Details | Admin | ShipShape`,
     description: `Manage order ${id}`,
   }
 }

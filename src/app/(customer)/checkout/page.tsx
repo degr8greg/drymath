@@ -1,10 +1,10 @@
-import { Metadata } from 'next'
+ import { Metadata } from 'next'
 import { redirect } from 'next/navigation'
 import { getCurrentUser } from '@/actions/auth'
 import { CheckoutContent } from './checkout-content'
 
 export const metadata: Metadata = {
-  title: 'Checkout | DryMath',
+  title: 'Checkout | ShipShape',
   description: 'Complete your laundry order.',
 }
 

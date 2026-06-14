@@ -1,9 +1,9 @@
-import { Metadata } from 'next'
+ import { Metadata } from 'next'
 import prisma from '@/lib/prisma'
 import { formatDate } from '@/lib/utils'
 
 export const metadata: Metadata = {
-  title: 'Customers | Admin | DryMath',
+  title: 'Customers | Admin | ShipShape',
   description: 'View all customers',
 }
 

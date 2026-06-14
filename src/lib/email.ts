@@ -1,7 +1,7 @@
-const BREVO_API_KEY = process.env.BREVO_API_KEY
+ const BREVO_API_KEY = process.env.BREVO_API_KEY
 const BREVO_API_URL = 'https://api.brevo.com/v3/smtp/email'
-const FROM_EMAIL = process.env.FROM_EMAIL || 'noreply@drymath.com'
-const FROM_NAME = process.env.FROM_NAME || 'DryMath'
+const FROM_EMAIL = process.env.FROM_EMAIL || 'noreply@ShipShape.com'
+const FROM_NAME = process.env.FROM_NAME || 'ShipShape'
 
 interface SendEmailParams {
   to: { email: string; name?: string }[]
@@ -50,20 +50,20 @@ async function sendEmail({ to, subject, htmlContent, textContent }: SendEmailPar
 export async function sendWelcomeEmail(email: string, name: string) {
   return sendEmail({
     to: [{ email, name }],
-    subject: 'Welcome to DryMath!',
+    subject: 'Welcome to ShipShape!',
     htmlContent: `
       <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
-        <h1 style="color: #2563eb;">Welcome to DryMath!</h1>
+        <h1 style="color: #2563eb;">Welcome to ShipShape!</h1>
         <p>Hi ${name || 'there'},</p>
-        <p>Thank you for creating an account with DryMath. We're excited to have you!</p>
-        <p>With DryMath, you can:</p>
+        <p>Thank you for creating an account with ShipShape. We're excited to have you!</p>
+        <p>With ShipShape, you can:</p>
         <ul>
           <li>Schedule laundry pickups at your convenience</li>
           <li>Track your orders in real-time</li>
           <li>Enjoy professional cleaning services</li>
         </ul>
         <p>Ready to get started? <a href="${process.env.NEXTAUTH_URL || 'http://localhost:3000'}/services" style="color: #2563eb;">Browse our services</a></p>
-        <p>Best regards,<br/>The DryMath Team</p>
+        <p>Best regards,<br/>The ShipShape Team</p>
       </div>
     `,
   })
@@ -94,7 +94,7 @@ export async function sendOrderConfirmationEmail(
         </div>
         <p>We'll notify you when our driver is on the way for pickup.</p>
         <p><a href="${process.env.NEXTAUTH_URL || 'http://localhost:3000'}/orders" style="color: #2563eb;">Track your order</a></p>
-        <p>Best regards,<br/>The DryMath Team</p>
+        <p>Best regards,<br/>The ShipShape Team</p>
       </div>
     `,
   })
@@ -115,7 +115,7 @@ export async function sendOrderStatusUpdateEmail(
     IRONING: 'Your items are being ironed.',
     READY: 'Your items are ready for delivery!',
     OUT_FOR_DELIVERY: 'Your items are out for delivery.',
-    DELIVERED: 'Your items have been delivered. Thank you for choosing DryMath!',
+    DELIVERED: 'Your items have been delivered. Thank you for choosing ShipShape!',
     CANCELLED: 'Your order has been cancelled.',
   }
 
@@ -134,7 +134,7 @@ export async function sendOrderStatusUpdateEmail(
         </div>
         <p>${message}</p>
         <p><a href="${process.env.NEXTAUTH_URL || 'http://localhost:3000'}/orders" style="color: #2563eb;">View order details</a></p>
-        <p>Best regards,<br/>The DryMath Team</p>
+        <p>Best regards,<br/>The ShipShape Team</p>
       </div>
     `,
   })
@@ -162,7 +162,7 @@ export async function sendPickupReminderEmail(
         </div>
         <p>Please ensure your items are ready for pickup at the scheduled time.</p>
         <p><a href="${process.env.NEXTAUTH_URL || 'http://localhost:3000'}/orders" style="color: #2563eb;">View order details</a></p>
-        <p>Best regards,<br/>The DryMath Team</p>
+        <p>Best regards,<br/>The ShipShape Team</p>
       </div>
     `,
   })
@@ -188,7 +188,7 @@ export async function sendDeliveryNotificationEmail(
         </div>
         <p>Please ensure someone is available to receive your items.</p>
         <p><a href="${process.env.NEXTAUTH_URL || 'http://localhost:3000'}/orders" style="color: #2563eb;">Track your order</a></p>
-        <p>Best regards,<br/>The DryMath Team</p>
+        <p>Best regards,<br/>The ShipShape Team</p>
       </div>
     `,
   })
@@ -216,7 +216,7 @@ export async function sendRefundNotificationEmail(
         </div>
         <p>The refund should appear in your account within 5-10 business days, depending on your bank.</p>
         <p>If you have any questions, please don't hesitate to contact us.</p>
-        <p>Best regards,<br/>The DryMath Team</p>
+        <p>Best regards,<br/>The ShipShape Team</p>
       </div>
     `,
   })

@@ -1,11 +1,11 @@
-import { Metadata } from 'next'
+ import { Metadata } from 'next'
 import { redirect } from 'next/navigation'
 import { getCurrentUser } from '@/actions/auth'
 import { ProfileForm } from '@/components/forms/profile-form'
 
 export const metadata: Metadata = {
-  title: 'Profile | DryMath',
-  description: 'Manage your DryMath account settings.',
+  title: 'Profile | ShipShape',
+  description: 'Manage your ShipShape account settings.',
 }
 
 export default async function ProfilePage() {
